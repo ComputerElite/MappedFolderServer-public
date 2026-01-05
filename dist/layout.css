@@ -1,0 +1,103 @@
+.flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.medImg {
+    height: 10vw;
+    padding: 10px;
+}
+
+blockquote {
+    text-align: left;
+}
+
+.left {
+    text-align: left;
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.grid2 {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.box {
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #FFFFFF11;
+    margin: 5px;
+}
+
+.whitebox {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #FFFFFF;
+}
+
+:root {
+    --speech-buuble-left: #ffffff20;
+    --speech-buuble-right: #789cff28;
+}
+
+.speech-bubble-left {
+    position: relative;
+    background: var(--speech-buuble-left);
+    text-align: center;
+    border-radius: 10px;
+    padding: 0px;
+    margin-bottom: 30px !important;
+}
+.speech-bubble-left:after {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    z-index: 1; 
+    border-style: solid;
+    border-width: 23px 25px 0 0;
+    border-color: var(--speech-buuble-left) transparent transparent transparent;
+    bottom: -23px;
+    left: 16%;
+    margin-left: -12.5px;
+}
+.speech-bubble-right {
+    position: relative;
+    background: var(--speech-buuble-right);
+    text-align: center;
+    border-radius: 10px;
+    padding: 0px;
+    margin-bottom: 30px !important;
+}
+.speech-bubble-right:after {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    z-index: 1; 
+    border-style: solid;
+    border-width: 0 25px 23px 0;
+    border-color: transparent var(--speech-buuble-right) transparent transparent;
+    bottom: -23px;
+    right: 16%;
+    margin-right: -12.5px;
+}
+
+
+.invert {
+    filter: invert()
+}
+
+.column {
+    flex-direction: column;
+}
+
+.margin-right {
+    margin-right: 10px;
+}
