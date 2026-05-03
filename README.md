@@ -1,4 +1,5 @@
-# MappedFolderServer-public
+> [!WARNING]
+> This repository has moved to Codeberg: https://codeberg.org/kaiya/MappedFolderServer-public # MappedFolderServer-public
 This repository contains various files for presentations with [Reveal.js](https://revealjs.com/).
 
 ## Intention
